@@ -195,6 +195,5 @@
       "rating": 4.7,
       "description": "A motivational story about achieving happiness, inner peace, and success by living a balanced life."
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
